@@ -1,0 +1,56 @@
+<!--
+ Copyright 2026 ariefsetyonugroho
+ 
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ 
+     https://www.apache.org/licenses/LICENSE-2.0
+ 
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebike Monitoring</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+        <div class="header">
+        <div class="title-wrapper"
+            style="display:flex; align-items:center; gap:10px; height:50px;">
+            
+            <img src="src/assets/logo_polkstj.png"
+                style="width:50px; ">
+
+            <span class="title"
+                style="display:flex; align-items:center; height:50px; line-height:1; margin:0;">
+                Ebike Monitoring System
+            </span>
+        </div>
+        <div class="header-actions">
+            <button id="history-btn" onclick="window.location.href='history.html'">History</button>
+            <button class="map-btn" onclick="openMaps()">
+                Open Maps
+            </button>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </div>
+    </div>
+    <div class="content-container">
+        <div id="iot-dashboard" class="iot-dashboard"></div>
+    </div>
+    <script src="src/js/config.js"></script>
+    <script src="src/js/script.js"></script>
+    <script src="src/js//auth.js"></script>
+    <script>
+        checkAuth();
+    </script>
+</body>
+</html>
